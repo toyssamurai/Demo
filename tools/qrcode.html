@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free QR Code Generator — download as PNG | ToolVault</title>
+  <meta name="description" content="Generate a QR code for any link, text or Wi-Fi network and download it as a PNG. Free, no signup, no watermark, runs 100% in your browser.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧰</text></svg>">
+</head>
+<body>
+<main>
+  <h1>🔲 QR Code Generator</h1>
+  <p class="muted">Free forever — no watermark. Type anything and download your QR code as a PNG.</p>
+  <div class="tool-layout">
+    <div class="panel">
+      <label for="qr-type">Type</label>
+      <select id="qr-type">
+        <option value="text">URL or text</option>
+        <option value="wifi">Wi-Fi network</option>
+        <option value="email">Email address</option>
+        <option value="tel">Phone number</option>
+      </select>
+      <div id="qr-text-fields">
+        <label for="qr-text">URL or text</label>
+        <input type="text" id="qr-text" placeholder="https://example.com">
+      </div>
+      <div id="qr-wifi-fields" class="hidden">
+        <label for="qr-ssid">Network name (SSID)</label><input type="text" id="qr-ssid">
+        <label for="qr-pass">Password</label><input type="text" id="qr-pass">
+        <label for="qr-enc">Security</label>
+        <select id="qr-enc"><option value="WPA">WPA/WPA2</option><option value="WEP">WEP</option><option value="nopass">None</option></select>
+      </div>
+      <div id="qr-email-fields" class="hidden">
+        <label for="qr-mail">Email address</label><input type="email" id="qr-mail" placeholder="hello@example.com">
+      </div>
+      <div id="qr-tel-fields" class="hidden">
+        <label for="qr-phone">Phone number</label><input type="text" id="qr-phone" placeholder="+15550000000">
+      </div>
+      <label for="qr-size">Size: <span id="qr-size-label">320</span> px</label>
+      <input type="range" id="qr-size" min="160" max="640" step="32" value="320">
+    </div>
+    <div>
+      <div class="panel qr-box" id="qr-out"><p class="muted">Your QR code will appear here.</p></div>
+      <div class="btn-row"><button type="button" class="btn btn-primary" id="dl-png">Download PNG</button></div>
+    </div>
+  </div>
+</main>
+<script src="../config.js"></script>
+<script src="../js/core.js"></script>
+<script src="../vendor/qrcode.js"></script>
+<script src="../js/tools/qrcode.js"></script>
+</body>
+</html>

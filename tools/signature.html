@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Email Signature Generator — Gmail &amp; Outlook | ToolVault</title>
+  <meta name="description" content="Create a polished HTML email signature for Gmail, Outlook or Apple Mail in one minute. Free, no signup, runs 100% in your browser.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧰</text></svg>">
+</head>
+<body>
+<main>
+  <h1>✍️ Email Signature Generator</h1>
+  <p class="muted">Fill in your details, pick a color, then copy the signature straight into Gmail or Outlook.</p>
+  <div id="upgrade"></div>
+  <div class="tool-layout">
+    <div class="panel">
+      <div class="grid-2">
+        <div><label for="sg-name">Full name</label><input type="text" id="sg-name" placeholder="Jane Doe"></div>
+        <div><label for="sg-title">Job title</label><input type="text" id="sg-title" placeholder="Head of Marketing"></div>
+        <div><label for="sg-company">Company</label><input type="text" id="sg-company" placeholder="Acme LLC"></div>
+        <div><label for="sg-phone">Phone</label><input type="text" id="sg-phone" placeholder="+1 555 000 0000"></div>
+        <div><label for="sg-email">Email</label><input type="email" id="sg-email" placeholder="jane@acme.com"></div>
+        <div><label for="sg-web">Website</label><input type="text" id="sg-web" placeholder="www.acme.com"></div>
+        <div><label for="sg-color">Accent color</label><input type="color" id="sg-color" value="#2f6fed" style="height:40px;padding:2px"></div>
+        <div><label for="sg-tagline">Tagline (optional)</label><input type="text" id="sg-tagline" placeholder="We build better websites."></div>
+      </div>
+    </div>
+    <div>
+      <div class="sig-frame" id="preview"></div>
+      <div class="btn-row">
+        <button type="button" class="btn btn-primary" id="copy-sig">Copy signature</button>
+        <button type="button" class="btn" id="copy-html">Copy HTML source</button>
+      </div>
+      <p class="muted" style="font-size:0.85rem">Gmail: Settings → See all settings → Signature → paste. Outlook: Settings → Compose → Signatures → paste.</p>
+    </div>
+  </div>
+</main>
+<script src="../config.js"></script>
+<script src="../js/core.js"></script>
+<script src="../js/tools/signature.js"></script>
+</body>
+</html>

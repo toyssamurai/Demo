@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Privacy Policy Generator — GDPR &amp; CCPA aware | ToolVault</title>
+  <meta name="description" content="Generate a Privacy Policy, Terms of Service, Cookie Policy and Disclaimer for your website in two minutes. GDPR and CCPA aware. Runs 100% in your browser.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧰</text></svg>">
+</head>
+<body>
+<main>
+  <h1>⚖️ Legal Policy Generator</h1>
+  <p class="muted">Answer a few questions, get a Privacy Policy, Terms of Service, Cookie Policy and Disclaimer tailored to your site. GDPR &amp; CCPA aware. Nothing you type leaves your browser.</p>
+
+  <div id="wizard" class="panel">
+    <div class="dots"><div class="dot" id="dot-0"></div><div class="dot" id="dot-1"></div><div class="dot" id="dot-2"></div><div class="dot" id="dot-3"></div></div>
+
+    <div id="step-0">
+      <h2>Your business</h2>
+      <div class="grid-2">
+        <div><label for="f-company">Company / your name</label><input type="text" id="f-company" placeholder="Acme LLC"></div>
+        <div><label for="f-website">Website name</label><input type="text" id="f-website" placeholder="Acme Shop"></div>
+        <div><label for="f-url">Website URL</label><input type="url" id="f-url" placeholder="https://example.com"></div>
+        <div><label for="f-email">Contact email</label><input type="email" id="f-email" placeholder="hello@example.com"></div>
+        <div><label for="f-country">Country (governing law)</label><input type="text" id="f-country" placeholder="United States"></div>
+      </div>
+      <p class="err" id="step-err"></p>
+    </div>
+
+    <div id="step-1" class="hidden">
+      <h2>What personal data do you collect?</h2>
+      <div class="check-row"><input type="checkbox" id="d-name" checked><label for="d-name">Name</label></div>
+      <div class="check-row"><input type="checkbox" id="d-email" checked><label for="d-email">Email address</label></div>
+      <div class="check-row"><input type="checkbox" id="d-phone"><label for="d-phone">Phone number</label></div>
+      <div class="check-row"><input type="checkbox" id="d-address"><label for="d-address">Mailing / billing address</label></div>
+      <div class="check-row"><input type="checkbox" id="d-payment"><label for="d-payment">Payment information</label></div>
+      <div class="check-row"><input type="checkbox" id="d-usage" checked><label for="d-usage">Usage data (analytics, IP, device)</label></div>
+    </div>
+
+    <div id="step-2" class="hidden">
+      <h2>Which apply to your site?</h2>
+      <div class="check-row"><input type="checkbox" id="x-accounts"><label for="x-accounts">Users can create accounts</label></div>
+      <div class="check-row"><input type="checkbox" id="x-payments"><label for="x-payments">You sell products or services</label></div>
+      <div class="check-row"><input type="checkbox" id="x-analytics" checked><label for="x-analytics">You use analytics (e.g. Google Analytics)</label></div>
+      <div class="check-row"><input type="checkbox" id="x-ads"><label for="x-ads">You show ads or use affiliate links</label></div>
+      <div class="check-row"><input type="checkbox" id="x-newsletter"><label for="x-newsletter">You send a newsletter / marketing email</label></div>
+      <div class="check-row"><input type="checkbox" id="x-sharing"><label for="x-sharing">You share aggregated data with partners</label></div>
+      <div class="check-row"><input type="checkbox" id="x-cookies" checked><label for="x-cookies">You use cookies</label></div>
+    </div>
+
+    <div id="step-3" class="hidden">
+      <h2>Compliance &amp; documents</h2>
+      <div class="check-row"><input type="checkbox" id="c-gdpr" checked><label for="c-gdpr">Include GDPR section (EU/UK visitors)</label></div>
+      <div class="check-row"><input type="checkbox" id="c-ccpa" checked><label for="c-ccpa">Include CCPA/CPRA section (California visitors)</label></div>
+      <h3>Documents to generate</h3>
+      <div class="check-row"><input type="checkbox" id="doc-privacy" checked><label for="doc-privacy">Privacy Policy</label></div>
+      <div class="check-row"><input type="checkbox" id="doc-terms" checked><label for="doc-terms">Terms of Service</label></div>
+      <div class="check-row"><input type="checkbox" id="doc-cookies" checked><label for="doc-cookies">Cookie Policy</label></div>
+      <div class="check-row"><input type="checkbox" id="doc-disclaimer" checked><label for="doc-disclaimer">Disclaimer</label></div>
+    </div>
+
+    <div class="btn-row">
+      <button type="button" class="btn hidden" id="btn-back">← Back</button>
+      <button type="button" class="btn btn-primary" id="btn-next">Next →</button>
+    </div>
+  </div>
+
+  <div id="results" class="hidden">
+    <div class="btn-row"><button type="button" class="btn" id="btn-edit">← Edit answers</button></div>
+    <div class="tabs" id="tabs"></div>
+    <div id="upgrade"></div>
+    <div class="doc-preview print-area" id="preview"></div>
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" id="dl-html">Download HTML</button>
+      <button type="button" class="btn" id="dl-md">Download Markdown</button>
+      <button type="button" class="btn" id="dl-txt">Download Text</button>
+      <button type="button" class="btn" id="copy-md">Copy Markdown</button>
+      <button type="button" class="btn" id="dl-all">Download all (HTML)</button>
+    </div>
+    <p class="muted fineprint">These documents are general-purpose templates, not legal advice. For specific legal questions, consult a qualified attorney.</p>
+  </div>
+</main>
+<script src="../config.js"></script>
+<script src="../js/core.js"></script>
+<script src="../js/templates.js"></script>
+<script src="../js/tools/policies.js"></script>
+</body>
+</html>

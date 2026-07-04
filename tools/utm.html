@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free UTM Link Builder — campaign URL generator | ToolVault</title>
+  <meta name="description" content="Build campaign tracking URLs with UTM parameters for Google Analytics. Free, no signup, runs 100% in your browser.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧰</text></svg>">
+</head>
+<body>
+<main>
+  <h1>🔗 UTM Link Builder</h1>
+  <p class="muted">Build tracking URLs for your marketing campaigns. The link updates as you type.</p>
+  <div class="panel" style="max-width:640px">
+    <label for="u-url">Website URL *</label>
+    <input type="url" id="u-url" placeholder="https://example.com/landing-page">
+    <label for="u-source">Campaign source * <span class="muted">(utm_source — e.g. newsletter, google, facebook)</span></label>
+    <input type="text" id="u-source" placeholder="newsletter">
+    <label for="u-medium">Campaign medium * <span class="muted">(utm_medium — e.g. email, cpc, social)</span></label>
+    <input type="text" id="u-medium" placeholder="email">
+    <label for="u-campaign">Campaign name <span class="muted">(utm_campaign)</span></label>
+    <input type="text" id="u-campaign" placeholder="summer-sale-2026">
+    <label for="u-term">Campaign term <span class="muted">(utm_term — paid keywords)</span></label>
+    <input type="text" id="u-term">
+    <label for="u-content">Campaign content <span class="muted">(utm_content — A/B variant)</span></label>
+    <input type="text" id="u-content">
+    <label>Your campaign URL</label>
+    <div class="code-out" id="u-out" style="max-height:none">Enter a URL, source and medium above.</div>
+    <div class="btn-row"><button type="button" class="btn btn-primary" id="u-copy">Copy URL</button></div>
+  </div>
+</main>
+<script src="../config.js"></script>
+<script src="../js/core.js"></script>
+<script src="../js/tools/utm.js"></script>
+</body>
+</html>

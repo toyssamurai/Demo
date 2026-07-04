@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Resume Builder — clean, ATS-friendly, PDF | ToolVault</title>
+  <meta name="description" content="Build a clean, ATS-friendly resume in minutes. Live preview, print or save as PDF. Free, no signup, your data never leaves your browser.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧰</text></svg>">
+</head>
+<body>
+<main>
+  <h1>📄 Resume Builder</h1>
+  <p class="muted">Fill in your details — the resume updates live. Print or save as PDF when you're happy with it.</p>
+  <div id="upgrade"></div>
+  <div class="tool-layout">
+    <div class="panel">
+      <div class="grid-2">
+        <div><label for="rs-name">Full name</label><input type="text" id="rs-name" placeholder="Jane Doe"></div>
+        <div><label for="rs-title">Professional title</label><input type="text" id="rs-title" placeholder="Senior Product Designer"></div>
+        <div><label for="rs-email">Email</label><input type="email" id="rs-email" placeholder="jane@example.com"></div>
+        <div><label for="rs-phone">Phone</label><input type="text" id="rs-phone" placeholder="+1 555 000 0000"></div>
+        <div><label for="rs-loc">Location</label><input type="text" id="rs-loc" placeholder="New York, NY"></div>
+        <div><label for="rs-link">Website / LinkedIn</label><input type="text" id="rs-link" placeholder="linkedin.com/in/janedoe"></div>
+      </div>
+      <label for="rs-summary">Professional summary</label>
+      <textarea id="rs-summary" rows="3" placeholder="Product designer with 8 years of experience..."></textarea>
+      <label>Work experience</label>
+      <div id="exp-list"></div>
+      <button type="button" class="btn" id="add-exp">+ Add position</button>
+      <label>Education</label>
+      <div id="edu-list"></div>
+      <button type="button" class="btn" id="add-edu">+ Add education</button>
+      <label for="rs-skills">Skills (comma-separated)</label>
+      <textarea id="rs-skills" rows="2" placeholder="Figma, User research, Prototyping"></textarea>
+    </div>
+    <div>
+      <div class="paper resume print-area" id="preview"></div>
+      <div class="btn-row">
+        <button type="button" class="btn btn-primary" id="btn-print">Print / Save as PDF</button>
+        <button type="button" class="btn" id="dl-html">Download HTML</button>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="../config.js"></script>
+<script src="../js/core.js"></script>
+<script src="../js/tools/resume.js"></script>
+</body>
+</html>

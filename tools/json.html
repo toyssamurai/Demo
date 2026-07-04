@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free JSON Formatter — validate, pretty-print, minify | ToolVault</title>
+  <meta name="description" content="Validate, pretty-print and minify JSON instantly. Free, no signup, your data never leaves your browser.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧰</text></svg>">
+</head>
+<body>
+<main>
+  <h1>🧩 JSON Formatter</h1>
+  <p class="muted">Paste JSON, then format or minify. Validation errors show the exact problem.</p>
+  <div class="tool-layout">
+    <div>
+      <label for="j-in">Input</label>
+      <textarea id="j-in" rows="16" placeholder='{"paste":"your JSON here"}'></textarea>
+      <div class="btn-row">
+        <button type="button" class="btn btn-primary" id="j-format">Format (2-space)</button>
+        <button type="button" class="btn" id="j-minify">Minify</button>
+        <button type="button" class="btn" id="j-copy">Copy output</button>
+      </div>
+      <p class="err" id="j-err"></p>
+    </div>
+    <div>
+      <label>Output</label>
+      <div class="code-out" id="j-out" style="min-height:300px"></div>
+    </div>
+  </div>
+</main>
+<script src="../config.js"></script>
+<script src="../js/core.js"></script>
+<script src="../js/tools/json.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Invoice Generator — print or save as PDF | ToolVault</title>
+  <meta name="description" content="Create a professional invoice with line items, tax and totals in one minute. Print it or save as PDF. Free, no signup, runs 100% in your browser.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧰</text></svg>">
+</head>
+<body>
+<main>
+  <h1>🧾 Invoice Generator</h1>
+  <p class="muted">Fill in the form — the invoice updates live. Print or save as PDF when you're done. Nothing leaves your browser.</p>
+  <div id="upgrade"></div>
+  <div class="tool-layout">
+    <div class="panel">
+      <div class="grid-2">
+        <div><label for="inv-num">Invoice #</label><input type="text" id="inv-num" value="INV-001"></div>
+        <div><label for="inv-date">Date</label><input type="date" id="inv-date"></div>
+        <div><label for="inv-due">Due date</label><input type="date" id="inv-due"></div>
+        <div><label for="inv-cur">Currency symbol</label><input type="text" id="inv-cur" value="$"></div>
+      </div>
+      <label for="inv-from">From (your business)</label>
+      <textarea id="inv-from" rows="3" placeholder="Acme LLC&#10;123 Main St&#10;hello@acme.com"></textarea>
+      <label for="inv-to">Bill to (client)</label>
+      <textarea id="inv-to" rows="3" placeholder="Client Inc.&#10;456 Oak Ave"></textarea>
+      <label>Line items</label>
+      <div class="items-editor" id="items"></div>
+      <button type="button" class="btn" id="add-item">+ Add item</button>
+      <div class="grid-2">
+        <div><label for="inv-tax">Tax rate (%)</label><input type="number" id="inv-tax" value="0" min="0" step="0.01"></div>
+        <div><label for="inv-disc">Discount (amount)</label><input type="number" id="inv-disc" value="0" min="0" step="0.01"></div>
+      </div>
+      <label for="inv-notes">Notes / payment instructions</label>
+      <textarea id="inv-notes" rows="2" placeholder="Payment due within 14 days. Bank: ..."></textarea>
+    </div>
+    <div>
+      <div class="paper print-area" id="preview"></div>
+      <div class="btn-row">
+        <button type="button" class="btn btn-primary" id="btn-print">Print / Save as PDF</button>
+        <button type="button" class="btn" id="dl-html">Download HTML</button>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="../config.js"></script>
+<script src="../js/core.js"></script>
+<script src="../js/tools/invoice.js"></script>
+</body>
+</html>

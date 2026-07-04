@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Word Counter — words, characters, reading time | ToolVault</title>
+  <meta name="description" content="Count words, characters, sentences, paragraphs and reading time as you type. Free, no signup, runs 100% in your browser.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧰</text></svg>">
+</head>
+<body>
+<main>
+  <h1>🔢 Word Counter</h1>
+  <p class="muted">Paste or type — counts update live. Nothing leaves your browser.</p>
+  <div class="stat-grid">
+    <div class="stat"><div class="n" id="s-words">0</div><div class="l">Words</div></div>
+    <div class="stat"><div class="n" id="s-chars">0</div><div class="l">Characters</div></div>
+    <div class="stat"><div class="n" id="s-nospace">0</div><div class="l">Chars (no spaces)</div></div>
+    <div class="stat"><div class="n" id="s-sent">0</div><div class="l">Sentences</div></div>
+    <div class="stat"><div class="n" id="s-para">0</div><div class="l">Paragraphs</div></div>
+    <div class="stat"><div class="n" id="s-read">0 min</div><div class="l">Reading time</div></div>
+  </div>
+  <textarea id="wc-text" rows="14" placeholder="Start typing or paste your text here..."></textarea>
+</main>
+<script src="../config.js"></script>
+<script src="../js/core.js"></script>
+<script src="../js/tools/wordcount.js"></script>
+</body>
+</html>

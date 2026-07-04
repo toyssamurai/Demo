@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Contract &amp; NDA Generator — freelance agreements | ToolVault</title>
+  <meta name="description" content="Generate a freelance service agreement or mutual NDA ready to sign, in two minutes. Free, no signup, runs 100% in your browser.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧰</text></svg>">
+</head>
+<body>
+<main>
+  <h1>🤝 Contract &amp; NDA Generator</h1>
+  <p class="muted">Pick a document, fill in the parties and terms, and download a contract ready to sign.</p>
+  <div class="tabs">
+    <button type="button" class="tab active" id="tab-freelance">Freelance Agreement</button>
+    <button type="button" class="tab" id="tab-nda">Mutual NDA</button>
+  </div>
+  <div id="upgrade"></div>
+  <div class="tool-layout">
+    <div class="panel">
+      <div id="form-freelance">
+        <div class="grid-2">
+          <div><label for="fl-client">Client name</label><input type="text" id="fl-client" placeholder="Client Inc."></div>
+          <div><label for="fl-provider">Service provider (you)</label><input type="text" id="fl-provider" placeholder="Jane Doe"></div>
+          <div><label for="fl-fee">Fee / rate</label><input type="text" id="fl-fee" placeholder="$2,500 fixed fee (or $75/hour)"></div>
+          <div><label for="fl-payterms">Payment terms</label><input type="text" id="fl-payterms" value="within 14 days of invoice"></div>
+          <div><label for="fl-start">Start date</label><input type="text" id="fl-start" placeholder="August 1, 2026"></div>
+          <div><label for="fl-notice">Termination notice (days)</label><input type="number" id="fl-notice" value="14" min="1"></div>
+          <div><label for="fl-country">Governing law (country/state)</label><input type="text" id="fl-country" placeholder="the State of New York, USA"></div>
+        </div>
+        <label for="fl-services">Description of services</label>
+        <textarea id="fl-services" rows="3" placeholder="Design and develop a marketing website of up to 5 pages, including..."></textarea>
+      </div>
+      <div id="form-nda" class="hidden">
+        <div class="grid-2">
+          <div><label for="nd-p1">Party one</label><input type="text" id="nd-p1" placeholder="Acme LLC"></div>
+          <div><label for="nd-p2">Party two</label><input type="text" id="nd-p2" placeholder="Beta Corp"></div>
+          <div><label for="nd-years">Confidentiality term (years)</label><input type="number" id="nd-years" value="3" min="1"></div>
+          <div><label for="nd-country">Governing law (country/state)</label><input type="text" id="nd-country" placeholder="the State of Delaware, USA"></div>
+        </div>
+        <label for="nd-purpose">Purpose of disclosure</label>
+        <textarea id="nd-purpose" rows="2" placeholder="evaluating a potential software development partnership"></textarea>
+      </div>
+      <div class="btn-row"><button type="button" class="btn btn-primary" id="btn-generate">Generate document</button></div>
+    </div>
+    <div>
+      <div class="doc-preview print-area" id="preview"><p class="muted">Your document will appear here.</p></div>
+      <div class="btn-row hidden" id="actions">
+        <button type="button" class="btn btn-primary" id="btn-print">Print / Save as PDF</button>
+        <button type="button" class="btn" id="dl-html">Download HTML</button>
+        <button type="button" class="btn" id="dl-md">Download Markdown</button>
+        <button type="button" class="btn" id="copy-md">Copy Markdown</button>
+      </div>
+      <p class="muted fineprint">These are general-purpose templates, not legal advice. For high-stakes agreements, have a qualified attorney review the final document.</p>
+    </div>
+  </div>
+</main>
+<script src="../config.js"></script>
+<script src="../js/core.js"></script>
+<script src="../js/templates.js"></script>
+<script src="../js/contracts.js"></script>
+<script src="../js/tools/contract.js"></script>
+</body>
+</html>

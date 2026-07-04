@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# After setting SITE_URL in config.js, run `node build-sitemap.js` and
+# uncomment the line below with your real URL:
+# Sitemap: https://YOUR-SITE-URL/sitemap.xml

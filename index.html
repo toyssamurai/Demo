@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ToolVault — 12 essential business tools in your browser</title>
+  <meta name="description" content="Free online tools for small businesses and freelancers: privacy policy generator, invoice generator, resume builder, contracts, QR codes and more. 100% private — everything runs in your browser.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧰</text></svg>">
+</head>
+<body>
+<main>
+  <section class="hero">
+    <h1>Every document your business needs.<br>One toolbox.</h1>
+    <p>Privacy policies, invoices, resumes, contracts, QR codes and more — generated instantly, 100% in your browser. No signup. Your data never leaves your device.</p>
+    <a class="btn btn-primary" href="#tools">Browse the tools ↓</a>
+  </section>
+
+  <section id="tools">
+    <h2>All tools</h2>
+    <div class="tool-grid" id="tool-grid"></div>
+  </section>
+
+  <section id="pricing">
+    <h2 style="text-align:center">Pricing</h2>
+    <div class="panel pricing-card">
+      <h3>ToolVault Pro — Lifetime</h3>
+      <div class="price" id="price-label">$29</div>
+      <p class="muted">One-time payment. No subscription. Ever.</p>
+      <ul>
+        <li>All 6 free tools — free forever, no account needed</li>
+        <li>All 6 Pro document generators, watermark-free</li>
+        <li>Unlimited documents: policies, invoices, resumes, contracts, receipts, signatures</li>
+        <li>Instant unlock after checkout — works on all your devices</li>
+        <li>Lifetime access, including every tool added later</li>
+      </ul>
+      <div id="buy-area"></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Why ToolVault?</h2>
+    <div class="grid-2">
+      <div>
+        <h3>🔒 Private by design</h3>
+        <p class="muted">Every tool runs entirely in your browser. Nothing you type is ever uploaded, stored, or seen by anyone — including us.</p>
+        <h3>⚡ Instant</h3>
+        <p class="muted">No accounts, no email walls, no waiting. Open a tool, fill in the form, get your document.</p>
+      </div>
+      <div>
+        <h3>💸 Honest pricing</h3>
+        <p class="muted">Half the tools are free forever. The document generators are a single one-time payment — not another subscription.</p>
+        <h3>📄 Real documents</h3>
+        <p class="muted">Print-ready invoices, ATS-friendly resumes, GDPR/CCPA-aware policies, and contracts ready to sign.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="js/core.js"></script>
+<script>
+(function () {
+  "use strict";
+  var grid = document.getElementById("tool-grid");
+  window.TV.TOOLS.forEach(function (t) {
+    var a = document.createElement("a");
+    a.className = "tool-card";
+    a.href = "tools/" + t.id + ".html";
+    a.innerHTML = (t.pro ? '<span class="badge-pro">PRO</span>' : "") +
+      '<div class="icon">' + t.icon + "</div><h3>" + t.title + "</h3><p>" + t.desc + "</p>";
+    grid.appendChild(a);
+  });
+  var cfg = window.CONFIG || {};
+  document.getElementById("price-label").textContent = cfg.PRICE_LABEL || "$29";
+  var buy = document.getElementById("buy-area");
+  if (window.TV.isUnlocked()) {
+    buy.innerHTML = '<p style="color:var(--ok);font-weight:700">✓ ' +
+      (cfg.PAYMENT_LINK ? "Pro is unlocked on this device. Thank you!" : "Setup mode — all Pro features currently unlocked.") + "</p>";
+  } else {
+    buy.innerHTML = '<a class="btn btn-buy" href="' + cfg.PAYMENT_LINK + '">Unlock Pro — ' + (cfg.PRICE_LABEL || "$29") + " one-time</a>";
+  }
+})();
+</script>
+</body>
+</html>
